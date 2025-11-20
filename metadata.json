@@ -1,0 +1,7 @@
+{
+  "name": "4UDEV TOOLS: AI-Powered",
+  "description": "Protege tus PDFs, chatea con tus documentos, genera y edita imágenes, y conversa con una IA en tiempo real.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
